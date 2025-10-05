@@ -1,0 +1,6 @@
+@if (homeInfo$ | async; as homeInfo) {
+  <h1>{{ homeInfo.title }}</h1>
+  <p>{{ homeInfo.description }}</p>
+  <img [src]="homeInfo.imageUrl" alt="{{ homeInfo.title }}" />
+}
+
